@@ -1,0 +1,163 @@
+/* Import Font dari Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap');
+
+:root {
+    --primary-color: #717744;
+    --secondary-color: #373020;
+    --accent-color: #766153;
+    --light-bg: #eff1ed;
+    --light-color: #ffffff;
+}
+
+/* Semua Bagian */
+body {
+    font-family: 'Merriweather', serif;
+    background-color: var(--light-bg);
+    color: var(--secondary-color);
+    line-height: 1.6;
+}
+
+/* Custom Bootstrap Colors */
+.bg-naturware-primary {
+    background-color: var(--primary-color) !important;
+}
+
+.bg-naturware-secondary {
+    background-color: var(--secondary-color) !important;
+}
+
+.bg-naturware-accent {
+    background-color: var(--accent-color) !important;
+}
+
+.text-naturware-light {
+    color: var(--light-bg) !important;
+}
+
+.btn-naturware {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+}
+
+.btn-naturware:hover {
+    background-color: var(--accent-color);
+    color: white;
+}
+
+/* Navbar */
+.navbar-nav .nav-link {
+    color: var(--light-color) !important;
+    font-weight: bold;
+    padding: 8px 15px !important;
+    border-radius: 6px;
+    margin: 0 5px;
+    transition: background 0.3s;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    background-color: var(--accent-color) !important;
+}
+
+section:first-of-type {
+    margin-top: 40px;
+}
+
+/* Cards */
+.naturware-card {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    border: none;
+    transition: transform 0.3s;
+}
+
+.naturware-card:hover {
+    transform: translateY(-5px);
+}
+
+.naturware-card img {
+    border-radius: 10px 10px 0 0;
+    height: 220px;
+    object-fit: cover;
+}
+
+/* Tables */
+.naturware-table {
+    background: rgba(239, 241, 237, 0.8);
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.2);
+    color: var(--secondary-color);
+}
+
+.naturware-table th {
+    background-color: var(--secondary-color);
+    color: var(--light-color);
+}
+
+.naturware-table tr:nth-child(even) {
+    background-color: rgba(113, 119, 68, 0.15);
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(rgba(55, 48, 32, 0.85), rgba(55, 48, 32, 0.9)), 
+                url('images/alatmakan3.jpg') no-repeat center center/cover;
+    color: var(--light-color);
+    padding: 100px 0;
+}
+
+/* Footer */
+footer {
+    background: var(--secondary-color);
+    color: var(--light-color);
+}
+
+/* Features List */
+.feature-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.feature-list li {
+    background: #e8ebee;
+    padding: 10px 15px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+/* Gallery Effects */
+.gallery-img {
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.gallery-img:hover {
+    transform: scale(1.05);
+}
+
+/* Form Styling */
+.naturware-form {
+    background-color: #f8f9fa;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.error {
+    color: #dc3545;
+    font-size: 0.875rem;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .hero-section {
+        padding: 60px 0;
+    }
+    
+    .navbar-brand img {
+        height: 60px;
+    }
+}
+
+

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profil UMKM - Naturware</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Header & Navbar -->
+  <header class="hero-section">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-naturware-secondary fixed-top">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <img src="images/logo.png" alt="Logo Naturware" height="80">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Beranda</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="tentang.html">Tentang Kami</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="produk.html">Produk</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="galeri.html">Galeri</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="kontak.html">Kontak</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container text-center mt-5 pt-5">
+      <h1 class="display-3 fw-bold mb-3">Naturware</h1>
+      <h2 class="h3 mb-4">Natural Tableware</h2>
+      <p class="lead">Alat makan alami, aman, dan ramah lingkungan untuk setiap sajian Anda</p>
+    </div>
+  </header>
+
+    <main class="container py-5 mt-5">
+        <!-- Gallery Grid -->
+        <section class="mb-5 galeri"> <!-- TAMBAHKAN CLASS "galeri" -->
+            <h2 class="text-center text-naturware-primary mb-4">Produk & Kegiatan Kami</h2>
+            <div class="row g-4">
+                <!-- Gallery Item 1 -->
+                <div class="col-md-4">
+                    <div class="naturware-card card"> <!-- TAMBAHKAN CLASS "card" -->
+                        <img src="images/pembuatan.jpeg" class="card-img-top gallery-img" 
+                             alt="Proses pembuatan alat makan kayu">
+                        <div class="card-body text-center">
+                            <p class="card-text fw-bold caption-text">Proses pembuatan alat makan kayu</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Gallery Item 2 -->
+                <div class="col-md-4">
+                    <div class="naturware-card card"> <!-- TAMBAHKAN CLASS "card" -->
+                        <img src="images/kemasan.jpg" class="card-img-top gallery-img" 
+                             alt="Kemasan produk alat makan kayu">
+                        <div class="card-body text-center">
+                            <p class="card-text fw-bold caption-text">Kemasan produk alat makan kayu</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Gallery Item 3 -->
+                <div class="col-md-4">
+                    <div class="naturware-card card"> <!-- TAMBAHKAN CLASS "card" -->
+                        <img src="images/pameran.jpg" class="card-img-top gallery-img" 
+                             alt="Stand UMKM pameran">
+                        <div class="card-body text-center">
+                            <p class="card-text fw-bold caption-text">Pameran UMKM</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Gallery Item 4 -->
+                <div class="col-md-4">
+                    <div class="naturware-card card"> <!-- TAMBAHKAN CLASS "card" -->
+                        <img src="images/piringmahoni.jpeg" class="card-img-top gallery-img" 
+                             alt="Piring Kayu Mahoni">
+                        <div class="card-body text-center">
+                            <p class="card-text fw-bold caption-text">Piring Kayu Mahoni</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Gallery Item 5 -->
+                <div class="col-md-4">
+                    <div class="naturware-card card"> <!-- TAMBAHKAN CLASS "card" -->
+                        <img src="images/mangkokmahoni.jpg" class="card-img-top gallery-img" 
+                             alt="Mangkok Kayu Jati">
+                        <div class="card-body text-center">
+                            <p class="card-text fw-bold caption-text">Mangkok Kayu Jati</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Gallery Item 6 -->
+                <div class="col-md-4">
+                    <div class="naturware-card card"> <!-- TAMBAHKAN CLASS "card" -->
+                        <img src="images/sendokgarpu.jpeg" class="card-img-top gallery-img" 
+                             alt="Set Alat Makan Mahoni">
+                        <div class="card-body text-center">
+                            <p class="card-text fw-bold caption-text">Set Alat Makan Mahoni</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Description -->
+        <section class="text-center">
+            <div class="naturware-card p-5">
+                <h3 class="text-naturware-primary mb-4">Keunggulan Produk Naturware</h3>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <i class="bi bi-arrow-repeat fs-1 text-naturware-primary mb-3"></i>
+                        <h5>Ramah Lingkungan</h5>
+                        <p>Produk biodegradable dan sustainable</p>
+                    </div>
+                    <div class="col-md-4">
+                        <i class="bi bi-heart-fill fs-1 text-naturware-primary mb-3"></i>
+                        <h5>Handmade</h5>
+                        <p>Dibuat dengan penuh perhatian dan ketelitian</p>
+                    </div>
+                    <div class="col-md-4">
+                        <i class="bi bi-award-fill fs-1 text-naturware-primary mb-3"></i>
+                        <h5>Kualitas Premium</h5>
+                        <p>Kayu pilihan dengan finishing terbaik</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-naturware-secondary text-white py-4">
+        <div class="container text-center">
+            <p class="mb-0">&copy; 2025 Naturware. Hak cipta dilindungi.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <!-- Custom JS -->
+    <script src="galeri.js"></script>
+    <script>
+        // Inisialisasi galeri saat halaman dimuat
+        document.addEventListener('DOMContentLoaded', function() {
+            initGaleri();
+        });
+    </script>
+</body>
+</html>

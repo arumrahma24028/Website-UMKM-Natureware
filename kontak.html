@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profil UMKM - Naturware</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Header & Navbar -->
+  <header class="hero-section">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-naturware-secondary fixed-top">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <img src="images/logo.png" alt="Logo Naturware" height="80">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Beranda</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="tentang.html">Tentang Kami</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="produk.html">Produk</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="galeri.html">Galeri</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="kontak.html">Kontak</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container text-center mt-5 pt-5">
+      <h1 class="display-3 fw-bold mb-3">Naturware</h1>
+      <h2 class="h3 mb-4">Natural Tableware</h2>
+      <p class="lead">Alat makan alami, aman, dan ramah lingkungan untuk setiap sajian Anda</p>
+    </div>
+  </header>
+
+<!-- MAIN CONTENT -->
+<main class="container py-5 mt-5">
+
+  <!-- FORM KONTAK -->
+  <section class="mb-5">
+    <h2 class="text-naturware-primary mb-3">Hubungi Kami</h2>
+    <p>Silahkan isi formulir berikut untuk menghubungi tim Naturware.</p>
+
+    <form id="formKontak" class="row g-3">
+
+      <div class="col-md-6">
+        <label class="form-label">Nama</label>
+        <input type="text" id="nama" class="form-control">
+        <small id="errorNama" class="text-danger"></small>
+      </div>
+
+      <div class="col-md-6">
+        <label class="form-label">Email</label>
+        <input type="email" id="email" class="form-control">
+        <small id="errorEmail" class="text-danger"></small>
+      </div>
+
+      <div class="col-md-6">
+        <label class="form-label">Nomor HP</label>
+        <input type="text" id="hp" class="form-control">
+        <small id="errorNomorHP" class="text-danger"></small>
+      </div>
+
+      <div class="col-md-6">
+        <label class="form-label d-block">Jenis Kelamin</label>
+        <div class="form-check form-check-inline">
+          <input class="form-check-input" type="radio" name="JenisKelamin" id="laki" value="Laki-laki">
+          <label class="form-check-label" for="laki">Laki-laki</label>
+        </div>
+        <div class="form-check form-check-inline">
+          <input class="form-check-input" type="radio" name="JenisKelamin" id="perempuan" value="Perempuan">
+          <label class="form-check-label" for="perempuan">Perempuan</label>
+        </div>
+        <small id="errorJenisKelamin" class="text-danger d-block"></small>
+      </div>
+
+      <div class="col-md-6">
+        <label class="form-label">Kategori Pesan</label>
+        <select id="kategori" class="form-select">
+          <option value="">-- Pilih Kategori --</option>
+          <option value="umum">Umum</option>
+          <option value="produk">Produk</option>
+          <option value="kerjasama">Kerja Sama</option>
+        </select>
+        <small id="errorKategori" class="text-danger"></small>
+      </div>
+
+      <div class="col-md-6">
+        <label class="form-label">Tanggal</label>
+        <input type="date" id="tanggal" class="form-control">
+        <small id="errorTanggal" class="text-danger"></small>
+      </div>
+
+      <div class="col-12">
+        <label class="form-label">Pesan</label>
+        <textarea id="pesan" rows="4" class="form-control"></textarea>
+        <small id="errorPesan" class="text-danger"></small>
+      </div>
+
+      <div class="col-12">
+        <label class="form-label">Upload File</label>
+        <input type="file" id="file" class="form-control">
+      </div>
+
+      <div class="col-12">
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" id="langganan">
+          <label class="form-check-label" for="langganan">
+            Saya ingin menerima newsletter
+          </label>
+        </div>
+      </div>
+
+      <div class="col-12">
+        <button class="btn btn-naturware">Kirim</button>
+        <button type="reset" class="btn btn-outline-secondary ms-2">Clear</button>
+      </div>
+
+      <p id="errorMsgKontak" class="text-danger"></p>
+      <p id="successMsg" class="text-success"></p>
+
+    </form>
+  </section>
+
+  <!-- FORM WEBINAR -->
+  <section>
+    <h2 class="text-naturware-primary mb-3">Pendaftaran Webinar</h2>
+    <p>Silahkan isi formulir berikut untuk mengikuti webinar kami.</p>
+
+    <form id="formWebinar" class="row g-3">
+
+      <div class="col-md-6">
+        <label class="form-label">Nama Lengkap</label>
+        <input type="text" id="namaWebinar" class="form-control">
+        <small id="errorNamaWebinar" class="text-danger"></small>
+      </div>
+
+      <div class="col-md-6">
+        <label class="form-label">Email</label>
+        <input type="email" id="emailWebinar" class="form-control">
+        <small id="errorEmailWebinar" class="text-danger"></small>
+      </div>
+
+      <div class="col-md-6">
+        <label class="form-label">Nomor HP</label>
+        <input type="text" id="hpWebinar" class="form-control">
+        <small id="errorHpWebinar" class="text-danger"></small>
+      </div>
+
+      <div class="col-md-6">
+        <label class="form-label">Topik Webinar</label>
+        <select id="topikWebinar" class="form-select">
+          <option value="">-- Pilih Topik --</option>
+          <option value="digital">Strategi Digital Marketing</option>
+          <option value="branding">Branding untuk UMKM</option>
+          <option value="konten">Cara Membuat Konten Menarik</option>
+        </select>
+        <small id="errorTopikWebinar" class="text-danger"></small>
+      </div>
+
+      <div class="col-12">
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" id="syaratWebinar">
+          <label class="form-check-label">
+            Saya menyetujui syarat & ketentuan
+          </label>
+        </div>
+        <small id="errorSyaratWebinar" class="text-danger"></small>
+      </div>
+
+      <div class="col-12">
+        <button class="btn btn-naturware">Daftar</button>
+        <button type="reset" class="btn btn-outline-secondary ms-2">Clear</button>
+      </div>
+
+      <p id="errorMsgWebinar" class="text-danger"></p>
+
+    </form>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="bg-naturware-secondary text-white py-4 mt-5">
+  <div class="container text-center">
+    <p class="mb-0">&copy; 2025 Naturware. Semua hak dilindungi.</p>
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Custom JS -->
+<script src="script.js"></script>
+
+</body>
+</html>
